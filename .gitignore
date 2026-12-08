@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+repo_exemplo/feira.db
+repo_exemplo/relatorio.txt
+
+# Segredo de quem clonar: a chave de API nunca entra no repositório.
+# O repo_exemplo/.env é o token FALSO do livro, e precisa ser versionado.
+.env
+.env.*
+!repo_exemplo/.env
+
+# Diário gravado em arquivo (Diario(arquivo=...)) e transcrições de sessão.
+*.jsonl
+
+# Registros crus da bancada: têm dados da conta e da máquina de quem rodou.
+# A versão publicável sai de tools/sanitizar_bancada.py, em bancada-publica/.
+bancada/

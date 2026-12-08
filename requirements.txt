@@ -1,0 +1,2 @@
+claude-agent-sdk==0.2.187
+pytest==9.0.3

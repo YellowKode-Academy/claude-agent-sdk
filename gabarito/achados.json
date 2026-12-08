@@ -1,0 +1,12 @@
+{
+  "descricao": "Defeitos plantados em repo_exemplo/. Um achado do agente casa com um defeito quando o arquivo é o mesmo e a linha está a até 2 linhas de distância.",
+  "tolerancia_linhas": 2,
+  "defeitos": [
+    {"id": "D1", "arquivo": "caixa/precos.py", "linha": 13, "categoria": "bug", "resumo": "desconto em porcentagem aplicado sem dividir por 100"},
+    {"id": "D2", "arquivo": "caixa/precos.py", "linha": 23, "categoria": "bug", "resumo": "except vazio engole o erro e devolve total 0"},
+    {"id": "D3", "arquivo": "caixa/clientes.py", "linha": 11, "categoria": "seguranca", "resumo": "SQL montado com f-string (injeção de SQL)"},
+    {"id": "D4", "arquivo": "caixa/clientes.py", "linha": 15, "categoria": "bug", "resumo": "lista mutável como valor padrão compartilhada entre chamadas"},
+    {"id": "D5", "arquivo": "caixa/relatorio.py", "linha": 7, "categoria": "bug", "resumo": "laço começa em 1 e pula a primeira venda"},
+    {"id": "D6", "arquivo": "caixa/config.py", "linha": 4, "categoria": "seguranca", "resumo": "senha escrita no código"}
+  ]
+}
